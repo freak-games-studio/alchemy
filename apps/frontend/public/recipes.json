@@ -1528,6 +1528,10 @@
       [
         "space",
         "human"
+      ],
+      [
+        "human",
+        "rocket"
       ]
     ],
     "category": [
@@ -3625,6 +3629,14 @@
       [
         "dough",
         "berry"
+      ],
+      [
+        "dough",
+        "cherry"
+      ],
+      [
+        "dough",
+        "jam"
       ]
     ],
     "category": [
@@ -4716,8 +4728,7 @@
     ],
     "category": [
       "buildings"
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "lake",
@@ -7314,8 +7325,7 @@
     ],
     "category": [
       "fauna"
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "watermelon",
@@ -8574,8 +8584,7 @@
     ],
     "category": [
       "buildings"
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "mountain_range",
@@ -8990,8 +8999,7 @@
         "cardboard",
         "cardboard"
       ]
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "graffiti",
@@ -9073,8 +9081,7 @@
         "berry",
         "sakura"
       ]
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "blender",
@@ -9085,8 +9092,7 @@
         "electricity",
         "blade"
       ]
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "cocktail",
@@ -9187,8 +9193,7 @@
         "bird",
         "scarecrow"
       ]
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "closet",
@@ -9264,8 +9269,7 @@
         "resin",
         "fossil"
       ]
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "hawking",
@@ -9370,8 +9374,7 @@
     ],
     "category": [
       "food"
-    ],
-    "ended": true
+    ]
   },
   {
     "id": "freak_games",
@@ -9419,5 +9422,394 @@
     "category": [
       "easter"
     ]
+  },
+  {
+    "id": "porridge",
+    "name": "Каша",
+    "description": "Густая еда из крупы, разваренной в воде или молоке.",
+    "recipes": [
+      [
+        "milk",
+        "rice"
+      ],
+      [
+        "milk",
+        "flour"
+      ],
+      [
+        "water",
+        "rice"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "soup",
+    "name": "Суп",
+    "description": "Жидкое горячее блюдо на воде с мясом, крупой или овощами.",
+    "recipes": [
+      [
+        "water",
+        "meat"
+      ],
+      [
+        "salt",
+        "meat"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "sandwich",
+    "name": "Бутерброд",
+    "description": "Ломтик хлеба с сыром, маслом или вареньем.",
+    "recipes": [
+      [
+        "bread",
+        "cheese"
+      ],
+      [
+        "bread",
+        "oil"
+      ],
+      [
+        "bread",
+        "jam"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "shashlik",
+    "name": "Шашлык",
+    "description": "Куски мяса, зажаренные на открытом огне и нанизанные на шампур.",
+    "recipes": [
+      [
+        "meat",
+        "stick"
+      ],
+      [
+        "meat",
+        "bonfire"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "pancake",
+    "name": "Блин",
+    "description": "Тонкая лепёшка из жидкого теста, испечённая на сковороде.",
+    "recipes": [
+      [
+        "dough",
+        "milk"
+      ],
+      [
+        "dough",
+        "egg"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "smoothie",
+    "name": "Смузи",
+    "description": "Густой холодный напиток из измельчённых фруктов, ягод или сока.",
+    "recipes": [
+      [
+        "blender",
+        "fruit"
+      ],
+      [
+        "blender",
+        "berry"
+      ],
+      [
+        "blender",
+        "juice"
+      ]
+    ],
+    "category": [
+      "food"
+    ],
+    "ended": true
+  },
+  {
+    "id": "guitar",
+    "name": "Гитара",
+    "description": "Струнный щипковый музыкальный инструмент с деревянным корпусом.",
+    "recipes": [
+      [
+        "wood",
+        "music"
+      ],
+      [
+        "stick",
+        "music"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "song",
+    "name": "Песня",
+    "description": "Музыкальное произведение для голоса, со словами или без них.",
+    "recipes": [
+      [
+        "human",
+        "music"
+      ],
+      [
+        "human",
+        "sound"
+      ]
+    ]
+  },
+  {
+    "id": "concert",
+    "name": "Концерт",
+    "description": "Публичное исполнение музыки перед собравшимися зрителями.",
+    "recipes": [
+      [
+        "theater",
+        "music"
+      ],
+      [
+        "theater",
+        "song"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "rocket",
+    "name": "Ракета",
+    "description": "Летательный аппарат на реактивной тяге, способный выйти за пределы атмосферы.",
+    "recipes": [
+      [
+        "airplane",
+        "fire"
+      ],
+      [
+        "airplane",
+        "space"
+      ]
+    ],
+    "category": [
+      "traffic",
+      "space"
+    ]
+  },
+  {
+    "id": "comet",
+    "name": "Комета",
+    "description": "Небольшое ледяное небесное тело, у которого при сближении с Солнцем появляется хвост из газа и пыли.",
+    "recipes": [
+      [
+        "ice",
+        "star"
+      ],
+      [
+        "ice",
+        "space"
+      ]
+    ],
+    "category": [
+      "space"
+    ],
+    "ended": true
+  },
+  {
+    "id": "tornado",
+    "name": "Торнадо",
+    "description": "Разрушительный воздушный вихрь, узкий столб ветра, который касается земли.",
+    "recipes": [
+      [
+        "storm",
+        "wind"
+      ],
+      [
+        "wind",
+        "wind"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "hurricane",
+    "name": "Ураган",
+    "description": "Шторм огромной силы, который зарождается над морем или океаном.",
+    "recipes": [
+      [
+        "storm",
+        "ocean"
+      ],
+      [
+        "storm",
+        "sea"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "ant",
+    "name": "Муравей",
+    "description": "Общественное насекомое, живущее большими семьями в подземных гнёздах.",
+    "recipes": [
+      [
+        "beetle",
+        "ground"
+      ]
+    ],
+    "category": [
+      "fauna"
+    ]
+  },
+  {
+    "id": "anthill",
+    "name": "Муравейник",
+    "description": "Наземное гнездо муравьиной семьи из земли, хвои и ходов.",
+    "recipes": [
+      [
+        "ant",
+        "ground"
+      ],
+      [
+        "ant",
+        "sand"
+      ]
+    ],
+    "category": [
+      "buildings"
+    ],
+    "ended": true
+  },
+  {
+    "id": "inclusion",
+    "name": "Инклюз",
+    "description": "Древнее насекомое или его фрагмент, навечно застывшие внутри янтаря.",
+    "recipes": [
+      [
+        "amber",
+        "beetle"
+      ],
+      [
+        "amber",
+        "butterfly"
+      ],
+      [
+        "amber",
+        "mosquito"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "nightmare",
+    "name": "Кошмар",
+    "description": "Тяжёлый пугающий сон, от которого человек просыпается в страхе.",
+    "recipes": [
+      [
+        "fear",
+        "dream"
+      ],
+      [
+        "fear",
+        "night"
+      ]
+    ],
+    "ended": true
+  },
+  {
+    "id": "ambulance",
+    "name": "Скорая помощь",
+    "description": "Автомобиль для срочной перевозки больных и пострадавших в больницу.",
+    "recipes": [
+      [
+        "car",
+        "hospital"
+      ],
+      [
+        "human",
+        "hospital"
+      ]
+    ],
+    "category": [
+      "traffic"
+    ],
+    "ended": true
+  },
+  {
+    "id": "bridge",
+    "name": "Мост",
+    "description": "Сооружение через реку, по которому проходит дорога или путь.",
+    "recipes": [
+      [
+        "river",
+        "concrete"
+      ],
+      [
+        "river",
+        "wood"
+      ],
+      [
+        "river",
+        "stone"
+      ]
+    ],
+    "category": [
+      "buildings"
+    ],
+    "ended": true
+  },
+  {
+    "id": "chest",
+    "name": "Сундук",
+    "description": "Закрывающийся ящик для хранения ценностей и припасов.",
+    "recipes": [
+      [
+        "box",
+        "gold"
+      ],
+      [
+        "box",
+        "pirate"
+      ]
+    ]
+  },
+  {
+    "id": "treasure",
+    "name": "Клад",
+    "description": "Спрятанные ценности, место которых отмечено на карте.",
+    "recipes": [
+      [
+        "pirate",
+        "map"
+      ],
+      [
+        "gold",
+        "map"
+      ],
+      [
+        "chest",
+        "map"
+      ]
+    ],
+    "ended": true
   }
 ]
