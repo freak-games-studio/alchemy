@@ -217,18 +217,12 @@ const emit = defineEmits<{
 
   @media screen and (min-width: 641px) {
     &__card--wide {
-      width: min(960px, calc(100vw - 48px));
-    }
-  }
+      width: min(760px, calc(100vw - 48px));
 
-  @media (prefers-reduced-motion: reduce) {
-    &__card,
-    &.menu-enter-active,
-    &.menu-leave-active,
-    &.menu-enter-active &__card,
-    &.menu-leave-active &__card,
-    &--minimized &__card {
-      transition: none;
+      .panel--left &,
+      .panel--right & {
+        width: min(660px, calc(100vw - 200px - env(safe-area-inset-left) - env(safe-area-inset-right)));
+      }
     }
   }
 }

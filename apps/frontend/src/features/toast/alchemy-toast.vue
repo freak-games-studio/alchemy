@@ -45,11 +45,4 @@ const message = useGame().toast.message
     opacity: 0;
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .toast.toast-enter-active,
-  .toast.toast-leave-active {
-    transition: none;
-  }
-}
 </style>

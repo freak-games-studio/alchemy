@@ -307,20 +307,6 @@ const itemStyle = computed(() => ({
     width: var(--puff-size);
     height: var(--puff-size);
   }
-
-  @media (prefers-reduced-motion: reduce) {
-    &__show--born,
-    &__wow-shape,
-    &__puff,
-    &__puff-dot {
-      animation: none;
-    }
-
-    &__smoke,
-    &__wow {
-      display: none;
-    }
-  }
 }
 
 @keyframes alchemy-show {
